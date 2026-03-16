@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 68092351 - เว็บไซต์ภาพยนตร์</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg custom-navbar navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <span style="color: #000;">SPU</span> <span style="color: #ff00ff;">SIT</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#movieNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="movieNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">หน้าแรก</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="movieDrop" role="button" data-bs-toggle="dropdown">
+                        ภาพยนตร์
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-dark">
+                        <li><a class="dropdown-item" href="#">Jurassic World</a></li>
+                        <li><a class="dropdown-item" href="#">Titanic</a></li>
+                        <li><a class="dropdown-item" href="#">The Nutcracker</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#about-section">เกี่ยวกับเรา</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">ติดต่อเรา</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="banner-section">
+    <div class="container text-center">
+        <h1 class="banner-text">สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="Jurassic.jpg" class="card-img-top movie-card-img" alt="Jurassic World">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Jurassic World</h5>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">ดูรายละเอียด</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="Titanic.jpg" class="card-img-top movie-card-img" alt="Titanic">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Titanic</h5>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">ดูรายละเอียด</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="Nutcrcaker.jpg" class="card-img-top movie-card-img" alt="Nutcracker">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The Nutcracker</h5>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">ดูรายละเอียด</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="contactModalLabel">ติดต่อเรา</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">อีเมล</label>
+                        <input type="email" class="form-control" placeholder="กรุณากรอกอีเมลของคุณ">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">หัวข้อ</label>
+                        <input type="text" class="form-control" placeholder="เสนอความคิดเห็น">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">รายละเอียด</label>
+                        <textarea class="form-control" rows="5"></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">ยกเลิก</button>
+                <button type="button" class="btn btn-outline-success">ส่งข้อมูล</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="bg-dark text-white mt-5 py-4">
+    <div class="container text-center">
+        <p class="mb-3">© 2025 Movie By 68092351</p> <div class="social-icons">
+            <a href="https://www.facebook.com" class="text-white mx-3" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+            <a href="https://www.instagram.com" class="text-white mx-3" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+            <a href="https://line.me" class="text-white mx-3" target="_blank"><i class="fab fa-line fa-2x"></i></a>
+        </div>
+    </div>
+</footer>
+
+<div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">รายละเอียดภาพยนตร์</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="Jurassic.jpg" class="img-fluid rounded" alt="Jurassic Poster">
+                    </div>
+                    <div class="col-md-7">
+                        <h4>Jurassic World</h4>
+                        <p><strong>ผู้กำกับ:</strong> Colin Trevorrow</p>
+                        <p><strong>นักแสดงนำ:</strong> Chris Pratt, Bryce Dallas Howard</p>
+                        <hr>
+                        <p><strong>เรื่องย่อ:</strong></p>
+                        <p>สวนสนุกไดโนเสาร์จูราสสิค เวิลด์ เกิดความวุ่นวายเมื่อไดโนเสาร์ดัดแปลงพันธุกรรมหลุดออกจากกรงขังและเริ่มไล่ล่าผู้คนบนเกาะ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">รายละเอียดภาพยนตร์</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="Titanic.jpg" class="img-fluid rounded" alt="Titanic Poster">
+                    </div>
+                    <div class="col-md-7">
+                        <h4>Titanic</h4>
+                        <p><strong>ผู้กำกับ:</strong> James Cameron</p>
+                        <p><strong>นักแสดงนำ:</strong> Leonardo DiCaprio, Kate Winslet</p>
+                        <hr>
+                        <p><strong>เรื่องย่อ:</strong></p>
+                        <p>โศกนาฏกรรมความรักต่างชนชั้นระหว่างแจ็คและโรส บนเรือสำราญที่ยิ่งใหญ่ที่สุดในโลกที่ต้องเผชิญกับอุบัติเหตุชนภูเขาน้ำแข็งกลางมหาสมุทร</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">รายละเอียดภาพยนตร์</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="Nutcrcaker.jpg" class="img-fluid rounded" alt="The Nutcracker Poster">
+                    </div>
+                    <div class="col-md-7">
+                        <h4>The Nutcracker and the Four Realms</h4>
+                        <p><strong>ผู้กำกับ:</strong> Lasse Hallström, Joe Johnston</p>
+                        <p><strong>นักแสดงนำ:</strong> Mackenzie Foy, Keira Knightley</p>
+                        <hr>
+                        <p><strong>เรื่องย่อ:</strong></p>
+                        <p>การเดินทางของคลาร่าสู่โลกคู่ขนานที่เต็มไปด้วยความมหัศจรรย์และอันตรายในดินแดนทั้งสี่ เพื่อตามหากุญแจที่จะปลดล็อคความลับที่แม่ทิ้งไว้ให้</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

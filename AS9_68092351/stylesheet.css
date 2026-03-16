@@ -1,0 +1,137 @@
+
+.movie-card-img {
+    height: 350px; 
+    object-fit: cover; 
+}
+
+
+.custom-navbar {
+    background-color: #070707 !important; 
+}
+
+.custom-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+
+.banner-section {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('welcome.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text {
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    color: white;
+}
+
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E") !important;
+}
+
+.navbar-toggler {
+    border-color: rgba(255,255,255,0.5) !important;
+}
+
+
+.custom-navbar {
+    background-color: #131212 !important;
+}
+
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+
+.dropdown-menu-dark .dropdown-item {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.dropdown-menu-dark .dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+
+.custom-navbar {
+    background-color: #0a0a0a !important;
+}
+
+
+.banner-section {
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('welcome.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text {
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+
+.movie-card-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.custom-navbar {
+    background-color: #070707 !important;
+}
+
+/* ตั้งค่า Banner พร้อมภาพพื้นหลังสวยงาม */
+.banner-section {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(welcome.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text {
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+
+.movie-poster {
+    height: 400px;
+    object-fit: cover;
+}
+
+.footer-dark {
+    background-color: #212529;
+    color: white;
+    padding: 40px 0;
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+
+.navbar-toggler {
+    border-color: rgba(255,255,255,0.5);
+}
